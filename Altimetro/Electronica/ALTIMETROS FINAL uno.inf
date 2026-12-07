@@ -1,0 +1,56 @@
+
+PCB Wizard 3 Gerber Export
+--------------------------
+
+Created : 03/10/2026 06:22:06 p. m.
+Source  : PCB Wizard 3.50 (28 Oct 2004)
+Design  : C:\Users\maryb\DYNX\Altimetro\Electronica\ALTIMETROS FINAL.pcb
+Title   : 
+Author  : 
+Company : 
+
+RS-274X (extended) Gerber export.
+2.3 format, inches, absolute.
+No zero supression.
+Aperture table defined in Gerber file.
+
+----
+
+File: "C:\Users\maryb\DYNX\Altimetro\Electronica\ALTIMETROS FINAL uno.gb0"
+
+  Board outline layer
+
+  D-Code   Type
+
+----
+
+File: "C:\Users\maryb\DYNX\Altimetro\Electronica\ALTIMETROS FINAL uno.gb1"
+
+  Bottom copper (solder side) layer
+
+  D-Code   Type
+  D10      Oval .100 .050
+  D11      Circle .010
+  D12      Circle .060
+
+----
+
+File: "C:\Users\maryb\DYNX\Altimetro\Electronica\ALTIMETROS FINAL uno.gb2"
+
+  Top copper (component side) layer
+
+  D-Code   Type
+  D10      Oval .100 .050
+
+----
+
+File: "C:\Users\maryb\DYNX\Altimetro\Electronica\ALTIMETROS FINAL uno.drl"
+
+  Drill hole layer
+
+  T-Code   Size
+  T01      .020
+
+----
+
+End of report.
